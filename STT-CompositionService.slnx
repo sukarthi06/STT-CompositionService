@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="CompositionService.Api/CompositionService.Api.csproj" />
+  <Project Path="CompositionService.Application/CompositionService.Application.csproj" />
+  <Project Path="CompositionService.Infra/CompositionService.Infra.csproj" />
+  <Project Path="CompositionService.ServiceDefaults/CompositionService.ServiceDefaults.csproj" />
+</Solution>
